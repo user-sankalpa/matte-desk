@@ -1,0 +1,5 @@
+.build/
+build/
+MatteDesk.app/
+MatteDesk.zip
+.DS_Store
