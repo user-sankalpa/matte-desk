@@ -65,10 +65,10 @@ slides away during swipes. These calls also rule out the Mac App Store.
 ## Uninstall
 
 Turn off Launch at login, quit, and delete `~/Applications/MatteDesk.app`.
-
+<!-- 
 ## Special thanks
 
-Special thanks to [@aayushkharel01](https://github.com/aayushkharel01) for his support in making this happen.
+Special thanks to [@aayushkharel01](https://github.com/aayushkharel01) for his support in making this happen. -->
 
 ## Contributing
 
